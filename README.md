@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-havacilik-yapay-zeka-gokmuhafiz`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -13,7 +17,7 @@
 [![Lisans](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Teknofest](https://img.shields.io/badge/Hedef-Teknofest_2026-red?style=for-the-badge&logo=rocket&logoColor=white)](https://www.teknofest.org/)
-[![Durum](https://img.shields.io/badge/Status-Grand_Elite_Edition-gold?style=for-the-badge)](https://github.com/bahattinyunus/teknofest_havacilikta_yapay_zeka)
+[![Durum](https://img.shields.io/badge/Status-Grand_Elite_Edition-gold?style=for-the-badge)](https://github.com/bahattinyunus/teknofest-havacilik-yapay-zeka-gokmuhafiz)
 [![MAVLink](https://img.shields.io/badge/Hardware-MAVLink_Professional-blue?style=for-the-badge)](https://mavlink.io/en/)
 [![AI](https://img.shields.io/badge/AI-Hybrid_Deep_Learning-green?style=for-the-badge)](https://ultralytics.com/)
 
@@ -212,7 +216,7 @@ python main.py
 SkyGuard AI, temiz kod (Clean Code) ve sağlam dosya hiyerarşisi (SOLID) prensiplerine sadıktır.
 
 ```
-teknofest_havacilikta_yapay_zeka/
+teknofest-havacilik-yapay-zeka-gokmuhafiz/
 ├── data/                  # Görev planları ve uçuş kayıtları
 ├── docs/                  # Teknik raporlar ve SITL rehberleri
 ├── notebooks/             # Model eğitim ve akademik analizler
