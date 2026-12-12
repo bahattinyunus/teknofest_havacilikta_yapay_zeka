@@ -8,11 +8,11 @@
   </a>
 </p>
 
-# 🛸 SkyGuard AI: Üstün Otonom Havacılık Sistemi (Grand Elite Edition)
+# 🛸 GÖK MUHAFIZ AI: Üstün Otonom Havacılık Sistemi (Grand Elite Edition)
 
 <div align="center">
 
-![SkyGuard AI Teknofest Banner](assets/banner.png)
+![GÖK MUHAFIZ AI Teknofest Banner](assets/banner.png)
 
 [![Lisans](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -23,7 +23,7 @@
 
 **"Mavi Vatan'ın ve Gök Vatan'ın Akıllı Bekçisi: Otonomide Sınır Tanımaz Seviye"**
 
-*SkyGuard AI, havacılık teknolojileri ile ileri seviye yapay zekayı birleştiren, Türkiye'nin teknoloji hamlesine vizyoner bir bakış sunan uçtan uca otonom bir ekosistemdir.*
+*GÖK MUHAFIZ AI, havacılık teknolojileri ile ileri seviye yapay zekayı birleştiren, Türkiye'nin teknoloji hamlesine vizyoner bir bakış sunan uçtan uca otonom bir ekosistemdir.*
 
 [🔭 Vizyon](#-vizyon) • [🏆 Yarışma ve Görev Akışı](#-teknofest-yarışma-ve-görev-detayları) • [🧠 Kabiliyetler](#-teknik-derinlik--kabiliyetler) • [🏗️ Mimari](#-sistem-mimarisi-deep-dive) • [🧪 RL Lab](#-yapay-zeka-laboratuvarı-reinforcement-learning) • [💡 Jüri Notları](#-jüri-ve-teknik-notlar-elite-bilgi-notu)
 
@@ -33,18 +33,18 @@
 
 ## 🔍 Kapsamlı Araştırma ve Rakip Analizi
 
-SkyGuard AI geliştirme sürecinde, hem yerel (Teknofest) hem de uluslararası havacılık ve yapay zeka ekosistemi derinlemesine analiz edilmiştir. Bu analiz, sistemimizin stratejik konumlandırılmasını ve teknik üstünlüklerini belirlemek için kritik öneme sahiptir.
+GÖK MUHAFIZ AI geliştirme sürecinde, hem yerel (Teknofest) hem de uluslararası havacılık ve yapay zeka ekosistemi derinlemesine analiz edilmiştir. Bu analiz, sistemimizin stratejik konumlandırılmasını ve teknik üstünlüklerini belirlemek için kritik öneme sahiptir.
 
 ### 🌐 Benzer Yarışmalar ve Platformlar
-SkyGuard AI mimarisi, aşağıdaki prestijli yarışmaların teknik gereksinimlerini de karşılayacak esnekliktedir:
+GÖK MUHAFIZ AI mimarisi, aşağıdaki prestijli yarışmaların teknik gereksinimlerini de karşılayacak esnekliktedir:
 - **Teknofest Savaşan İHA**: İleri seviye it dalaşı ve otonom hedef takibi (Visual Servoing modülümüz bu görev için optimize edilmiştir).
 - **Teknofest Robotaksi**: Otonom navigasyon ve trafik işaretleri algılama (A* Path Planner ve YOLOv8 entegrasyonumuzun temeli).
 - **MICCAI BraTS & AirSim Challenges**: Uluslararası otonom uçuş ve simülasyon tabanlı yapay zeka yarışmaları.
 
 ### 📊 Rakip ve Açık Kaynak Analizi
-Aşağıdaki tablo, SkyGuard AI'ın mevcut popüler açık kaynak çözümlerle karşılaştırmasını sunar:
+Aşağıdaki tablo, GÖK MUHAFIZ AI'ın mevcut popüler açık kaynak çözümlerle karşılaştırmasını sunar:
 
-| Özellik | ArduPilot / PX4 | Standart Kaggle Projeleri | **SkyGuard AI (Elite Ed.)** |
+| Özellik | ArduPilot / PX4 | Standart Kaggle Projeleri | **GÖK MUHAFIZ AI (Elite Ed.)** |
 | :--- | :--- | :--- | :--- |
 | **Kontrol Mantığı** | PID (Kural Tabanlı) | Sadece Görüntü İşleme | **Hibrit (PID + RL + Visual Servo)** |
 | **Donanım Soyutlama** | Kısıtlı | Yok | **MAVLink Professional Bridge** |
@@ -63,7 +63,7 @@ Projenin "Devlerin Omuzlarında" yükselmesi için referans alınan kritik açı
 
 ## 🔭 Vizyon
 
-**SkyGuard AI**, sıradan bir drone yazılımı olmanın ötesinde, otonom hava araçlarının "kognitif işletim sistemi" olma hedefiyle tasarlanmıştır. Geleneksel yöntemlerin (Rule-based) yetersiz kaldığı, değişken ve kaotik saha koşullarında; **Derin Öğrenme (DL)**, **Pekiştirmeli Öğrenme (RL)** ve **Gelişmiş Kontrol Teorisi'ni** kusursuz bir hibrit yapıda birleştirir. 
+**GÖK MUHAFIZ AI**, sıradan bir drone yazılımı olmanın ötesinde, otonom hava araçlarının "kognitif işletim sistemi" olma hedefiyle tasarlanmıştır. Geleneksel yöntemlerin (Rule-based) yetersiz kaldığı, değişken ve kaotik saha koşullarında; **Derin Öğrenme (DL)**, **Pekiştirmeli Öğrenme (RL)** ve **Gelişmiş Kontrol Teorisi'ni** kusursuz bir hibrit yapıda birleştirir. 
 
 Vizyonumuz, Türkiye'nin savunma sanayiindeki başarılarını sivil ve akademik düzeye indirgeyerek, her türlü "Arama-Kurtarma", "Gözetleme" ve "Lojistik" görevini, insan müdahalesine ihtiyaç duymadan, etik ve güvenlik prensipleri çerçevesinde yürütebilen akıllı bir platform sunmaktır. SkyGuard, gökyüzündeki gözünüz olmanın ötesinde, sahadaki en akıllı stratejistinizdir.
 
@@ -71,7 +71,7 @@ Vizyonumuz, Türkiye'nin savunma sanayiindeki başarılarını sivil ve akademik
 
 ## 🏆 Teknofest 2026: Havacılıkta Yapay Zeka Görevleri
 
-SkyGuard AI, 2026 yılı teknik şartnamesinde belirtilen üç ana görevi tam otonom ve yüksek hassasiyetle yerine getirmek üzere güncellenmiştir.
+GÖK MUHAFIZ AI, 2026 yılı teknik şartnamesinde belirtilen üç ana görevi tam otonom ve yüksek hassasiyetle yerine getirmek üzere güncellenmiştir.
 
 ### 🎯 Görev 1: Nesne Tespiti ve Durum Analizi
 - **Sınıflandırma**: İnsan, Taşıt, UAP (Park) ve UAİ (İniş) alanlarının gerçek zamanlı tespiti.
@@ -111,7 +111,7 @@ SkyGuard, "öğretilen" değil "öğrenen" bir sistemdir.
 
 ## 🏗️ Sistem Mimarisi (Deep-Dive)
 
-SkyGuard AI mimarisi, "Hizmet Odaklı" (Service-Oriented) bir yaklaşımla, her modülün birbirinden bağımsız ama uyum içinde çalıştığı bir yapıdır.
+GÖK MUHAFIZ AI mimarisi, "Hizmet Odaklı" (Service-Oriented) bir yaklaşımla, her modülün birbirinden bağımsız ama uyum içinde çalıştığı bir yapıdır.
 
 ```mermaid
 graph TD
@@ -186,7 +186,7 @@ model.learn(total_timesteps=20000)
 
 ## ⚡ Hızlı Başlangıç & Kurulum
 
-SkyGuard AI, karmaşık bir sistemi en basit şekilde çalıştırmanız için tasarlanmıştır.
+GÖK MUHAFIZ AI, karmaşık bir sistemi en basit şekilde çalıştırmanız için tasarlanmıştır.
 
 ### Sistem Gereksinimleri
 -   **İşletim Sistemi**: Windows (Önerilen) / Linux / macOS
@@ -213,7 +213,7 @@ python main.py
 
 ## 📁 Proje Anatomisi
 
-SkyGuard AI, temiz kod (Clean Code) ve sağlam dosya hiyerarşisi (SOLID) prensiplerine sadıktır.
+GÖK MUHAFIZ AI, temiz kod (Clean Code) ve sağlam dosya hiyerarşisi (SOLID) prensiplerine sadıktır.
 
 ```
 teknofest-havacilik-yapay-zeka-gokmuhafiz/
